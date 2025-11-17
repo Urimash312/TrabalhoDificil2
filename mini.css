@@ -1,0 +1,83 @@
+
+body{
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background:var(--bg);
+    margin:20px;
+    color:#111;
+
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ 
+}
+
+
+.container{
+    display:flex;
+    gap:var(--gap);
+    align-items:flex-start;
+    margin-top:16px;
+    flex-wrap:wrap;
+
+    width: 100%;
+    max-width: 900px; 
+    justify-content: center; 
+}
+
+.container > div{
+    background:var(--card);
+    padding:12px;
+    border-radius:var(--radius);
+    min-width:280px;
+    box-shadow:0 6px 18px rgba(15,23,42,0.05);
+
+    flex: 1 1 40%;
+    max-width: 440px;
+}
+
+
+.container > div{
+    background:var(--card);
+    padding:12px;
+    border-radius:var(--radius);
+    min-width:280px;
+    box-shadow:0 6px 18px rgba(15,23,42,0.05);
+}
+#Urgente{
+    border:3px solid red;
+}
+#Nao{
+    border:3px solid yellow;
+}
+
+
+#Lurgente, #Lnao{
+    list-style:none;
+    padding:8px;
+    margin:8px 0 0 0;
+    min-height:80px;
+}
+
+#Lurgente li, #Lnao li{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:8px 10px;
+    margin:8px 0;
+    border-radius:6px;
+    background:#fff;
+    border:1px solid rgba(15,23,42,0.04);
+    word-break:break-word;
+}
+
+.Muito{
+    font-weight:600;
+    font-size:14px;
+}
+
+.empty{
+    color:#6b7280;
+    font-style:italic;
+    text-align:center;
+}
